@@ -241,13 +241,13 @@ pub const configUSE_TICKLESS_IDLE: BaseType_t = 0;
 /// Minimum expected idle time before entering tickless sleep (in ticks).
 /// The idle task will only attempt to enter a low-power state if the
 /// expected idle time is at least this many ticks.
-pub const configEXPECTED_IDLE_TIME_BEFORE_SLEEP: super::types::TickType_t = 2;
+pub const configEXPECTED_IDLE_TIME_BEFORE_SLEEP: TickType_t = 2;
 
 /// Initial tick count value
-pub const configINITIAL_TICK_COUNT: super::types::TickType_t = 0;
+pub const configINITIAL_TICK_COUNT: TickType_t = 0;
 
 /// Idle task priority (always lowest)
-pub const tskIDLE_PRIORITY: super::types::UBaseType_t = 0;
+pub const tskIDLE_PRIORITY: UBaseType_t = 0;
 
 /// Stack overflow checking level (0=disabled, 1=simple, 2=full)
 pub const configCHECK_FOR_STACK_OVERFLOW: BaseType_t = 0;
